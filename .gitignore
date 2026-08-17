@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+*.iml
+
+# Logs
+logs/
+*.log
+
+# Model files (large, re-downloadable from HuggingFace)
+docker/embedding/
+
+# OS
+.DS_Store
+Thumbs.db
